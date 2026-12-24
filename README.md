@@ -3,7 +3,7 @@
   <summary><b>01. Inventory & Discrepancy Analysis (Ecart Tracking) - Excel / WPS</summary</b></summary>
    
   - **Tools:** Excel / WPS Office, Pivot Tables
-  - **Focus:** Physical inventory data cleaning, theoretical Vs. actual stock, écatr calculation, and action plan.
+  - **Focus:** Physical inventory data cleaning, theoretical vs. actual stock, écart calculation, and action plan.
   - 👉 [Open Project Folder & Full README](./01-Inventory-Ecart-Analysis/)
     
 </details>
