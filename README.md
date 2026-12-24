@@ -1,6 +1,6 @@
 # 📊 Data Analytics & Supply Chain Projects
 <details>
-  <summary><b>01. Inventory & Discrepancy Analysis (Ecart Tracking) - Excel / WPS</summary>b></summary>
+  <summary><b>01. Inventory & Discrepancy Analysis (Ecart Tracking) - Excel / WPS</summary</b></summary>
    
   - **Tools:** Excel / WPS Office, Pivot Tables
   - **Focus:** Physical inventory data cleaning, theoretical Vs. actual stock, écatr calculation, and action plan.
