@@ -1,1 +1,18 @@
-# Projects
+# 📊 Data Analytics & Supply Chain Projects
+<details>
+  <summary><b>01. Inventory & Discrepancy Analysis (Ecart Tracking) - Excel / WPS</summary>b></summary>
+   
+  - **Tools:** Excel / WPS Office, Pivot Tables
+  - **Focus:** Physical inventory data cleaning, theoretical Vs. actual stock, écatr calculation, and action plan.
+  - 👉 [Open Project Folder & Full README](./01-Inventory-Ecart-Analysis/)
+    
+</details>
+
+<details>
+  <summary><b>02. SQL Data Analysis Project - MySQL</b></summary>
+
+  - **Tools:** SQL (MySQL)
+  - **Focus:** Data cleaning, querying, aggregation, and business insights.
+  - 👉 [Open Project Folder & Full README](./02-SQL-Analysis/)
+
+</details>
