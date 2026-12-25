@@ -26,3 +26,23 @@ This project consolidate, cleans, and audits physical inventory records across *
 * **Description:** Presents the 'All-Food' (241 items, 92.12% descrepancy rate) and 'Consumables' (142 items, 7.75% descrepancy rate) sheets with 'Category' tags, Color-coded status rules ('Conditional Formatting') and 'Ecart status Summary' blocks.
 
 ![Conditional Formatting](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/3.Conditional-Formatting.png)
+
+### 4. Cross-Domain Comparison ('Comparison')
+* **Description:** Side-by-side comparison table contrasting 'Food' and 'consumables' across 'Match', 'Shortage', 'Superplus', 'Total Items', and 'Descrepancy Rate %'.
+
+| Metric | Food Count | % Food | Consumables Count | % Consumables |
+| :--- | :--- | :--- | :--- | :--- |
+| **Match** | 19 | 7.88% | 131 | 92.25% |
+| **Shortage** | 113 | 46.89% | 11 | 7.75% |
+| **Surplus** | 109 | 45.23% | 0 | 0.00% |
+| **Total Items** | **241** | **100.00%** | **142** % | **100.00%** |
+| **Discrepancy Rate %** | **92.12%** | - | **7.75%** | - |
+
+![Comparison Summary](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/4.Comparison.png)
+
+---
+
+## Key Analytical Interpretation
+* **High Two-Sided Variance in Food (92.12% Discrepancy):** Out of **241** food items, *222* items show variance-split almost evenly beteen **Shortage** (**113** items / **46.89%**) and **Surplus** (**109** items / **45.23%**), with only **19** items (**7.88%**) matching. This two-sided variance points to high daily movement, portioning/consuption logging gaps, or count cutoff timing differences.
+* **Strong Stock Aligment in Consumables (7.75% Discrepancy):** Out of **142** consumables items, **131** items (**92.25%**) are a **Match**, **11** items (**7.75%**) are a *Shortage**, and **0** items (**0.00%**) are a **Surplus**. Consumables show control overall, with discrerpancies limited solely to Shortages.
+* **Actionables Follow-Up:** Audit high-variance 'Food' items first (reviewing usage tracking, portioning rules, and count cutoff), while checking recorder points and count accuracy for th 11 'Consumables' items inShortage 
