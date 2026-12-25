@@ -1,4 +1,4 @@
-# Inventory Discrepancy & Variance Analysis('Food' vs. 'Consumables')
+# Inventory Discrepancy & Variance Analysis(`Food` vs. `Consumables`)
 
 ## Overview
 This project consolidate, cleans, and audits physical inventory records across **Food** ('All-Food', 241 items) and **Consumables** ('Consumables' 142 items) using **WPS Office** and **canva** to compute stock variance ('Ecart'), classify discrepancy statues, and compare operational control across both domains.
