@@ -5,7 +5,7 @@ This project consolidate, cleans, and audits physical inventory records across *
 
 ## Dataset & Scope
 * **Food ('All-Food'):** 241 items standardized with domain tagging ('Category') and variance status classification ('Match', 'Shortage', 'Surplus').
-* **Consumables ('Consumables'):** 143 items consolidated with'Ecart' tracking and summary reporting.
+* **Consumables ('Consumables'):** 142 items consolidated with'Ecart' tracking and summary reporting.
 * **Cross-Domain Comparison ('Comparison'):** Side-by-side summary comparing item counts, share percentages, and overall discrepancy rates across both domains.
 
 ---
