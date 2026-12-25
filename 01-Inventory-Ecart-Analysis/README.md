@@ -15,9 +15,14 @@ This project consolidate, cleans, and audits physical inventory records across *
 ### 1. Data Cleaning ('Text & Numeric Cleaning')
 * **Description:** Consolidates raw daily consuption and stock reports ('Stock Qty.', 'Total consumption', 'Bal.') and standardizes item descriptions using 'TRIM' so tect and numeric columns are uniform before variance calculation.
 
-![Ecart Calculation]([01-Inventory-Ecart-Analysis/1.Data-Cleaning.png](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/1.Data-Cleaning.png)
+![Ecart Calculation](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/1.Data-Cleaning.png)
 
 ### 2. Variance Calculation ('Ecart & Status classification)
 * **Description:** Compare 'Theoretical-Bal' against 'reported-Bal' to calculate 'Ecart' per item and classifies each record into 'Shortage' ('Ecart < 0'), 'Match' ('Ecart = 0'), or 'Superplus' ('Ecart > 0').
 
-![Data Cleaning][01-Inventory-Ecart-Analysis/2.Ecart.png](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/2.Ecart.png)
+![Data Cleaning](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/2.Ecart.png)
+
+### 3. Conditional Formatting & domain view ('All-Food' vs. 'consumables')
+* **Description:** Presents the 'All-Food' (241 items, 92.12% descrepancy rate) and 'Consumables' (142 items, 7.75% descrepancy rate) sheets with 'Category' tags, Color-coded status rules ('Conditional Formatting') and 'Ecart status Summary' blocks.
+
+![Conditional Formatting](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/3.Conditional-Formatting.png)
