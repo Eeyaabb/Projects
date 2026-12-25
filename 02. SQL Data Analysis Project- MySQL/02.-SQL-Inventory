@@ -1,0 +1,2 @@
+# 02. SQL Inventory & Discrepancy Analysis (`MySQL`)
+> **Status:** Work in progress - Migration the **Food** and **Consumables** inventory cleaning, `Ecart` variancecalculation, and cross-domain comparison workflow into **MySQL** step by step.
