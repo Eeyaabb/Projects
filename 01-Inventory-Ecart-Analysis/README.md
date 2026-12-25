@@ -1,1 +1,18 @@
+# Inventory Discrepancy & Variance Analysis('Food' vs. 'Consumables')
 
+## Overview
+This project consolidate, cleans, and audits physical inventory records across **Food** ('All-Food', 241 items) and **Consumables** ('Consumables' 142 items) using **WPS Office** and **canva** to compute stock variance ('Ecart'), classify discrepancy statues, and compare operational control across both domains.
+
+## Dataset & Scope
+* **Food ('All-Food'):** 241 items standardized with domain tagging ('Category') and variance status classification ('Match', 'Shortage', 'Surplus').
+* **Consumables ('Consumables'):** 143 items consolidated with'Ecart' tracking and summary reporting.
+* **Cross-Domain Comparison ('Comparison'):** Side-by-side summary comparing item counts, share percentages, and overall discrepancy rates across both domains.
+
+---
+
+## Step-by-step Workflow, Visuals & Descriptions
+
+### 1. Data Cleaning ('Text & Numeric Cleaning')
+* **Description:** Consolidates raw daily consuption and stock reports ('Stock Qty.', 'Total consumption', 'Bal.') and standardizes item descriptions using 'TRIM' so tect and numeric columns are uniform before variance calculation.
+
+![Data Cleaning](1.data-Cleaning.png)
