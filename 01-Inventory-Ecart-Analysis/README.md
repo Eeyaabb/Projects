@@ -15,4 +15,4 @@ This project consolidate, cleans, and audits physical inventory records across *
 ### 1. Data Cleaning ('Text & Numeric Cleaning')
 * **Description:** Consolidates raw daily consuption and stock reports ('Stock Qty.', 'Total consumption', 'Bal.') and standardizes item descriptions using 'TRIM' so tect and numeric columns are uniform before variance calculation.
 
-![Data Cleaning](01-Inventory-Ecart-Analysis/1.Data-Cleaning.png)
+![Data Cleaning]([01-Inventory-Ecart-Analysis/1.Data-Cleaning.png](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/1.Data-Cleaning.png))
