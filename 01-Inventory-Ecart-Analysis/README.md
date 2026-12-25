@@ -16,3 +16,8 @@ This project consolidate, cleans, and audits physical inventory records across *
 * **Description:** Consolidates raw daily consuption and stock reports ('Stock Qty.', 'Total consumption', 'Bal.') and standardizes item descriptions using 'TRIM' so tect and numeric columns are uniform before variance calculation.
 
 ![Data Cleaning]([01-Inventory-Ecart-Analysis/1.Data-Cleaning.png](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/1.Data-Cleaning.png)
+
+### 2. Variance Calculation ('Ecart & Status classification)
+* **Description:** Compare 'Theoretical-Bal' against 'reported-Bal' to calculate 'Ecart' per item and classifies each record into 'Shortage' ('Ecart < 0'), 'Match' ('Ecart = 0'), or 'Superplus' ('Ecart > 0').
+
+![Data Cleaning][01-Inventory-Ecart-Analysis/2.Ecart.png](https://github.com/Eeyaabb/Projects/blob/main/01-Inventory-Ecart-Analysis/2.Ecart.png)
