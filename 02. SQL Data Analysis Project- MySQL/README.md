@@ -9,7 +9,7 @@ Inventory variance analysis for **Food** (`food-raw.csv`) and **Consumables** (`
  <table>
  <tr>
   <td align="center">
-$$\fcolorbox{blue}{lightblue}{$\mathit{Ecart} = \mathit{bal}_{qty}-(\mathit{stock}_{qty} - \mathit{consumption}_{qty})$}$$
+$$\mathit{Ecart} = \mathit{bal}_{qty}-(\mathit{stock}_{qty} - \mathit{consumption}_{qty})$$
   </td>
   </tr>
 </table>
