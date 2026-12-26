@@ -58,4 +58,4 @@ Combined `food` and `consumables` via `UNION ALL` to compare `item_count`, `tota
 > 
 > - **MySQL & MySQL Workbench**
 > - **Canva & Github Markdown**
-> - 
+> 
