@@ -4,7 +4,9 @@ Inventory variance analysis for **Food** (`food-raw.csv`) and **Consumables** (`
 
 ## Calculation Logic & Status Rules
 - **Variance (`ecart`):**
+
 $\mathit{ecart} = \mathit{bal\qty}-(\mathit{stock\_qty} - \mathit{consumption\_qty})$
+
 - **Condition Status (`condition_status`):**
  - `Match`: `ecart=0`
  - `Shortage`: `ecart<0`
