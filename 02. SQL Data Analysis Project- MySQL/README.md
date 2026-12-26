@@ -1,6 +1,6 @@
 # Inventory Variance & Cross-Category Analysis (MYSQL)
 ## Overview
-Inventory variance analysis for **Food** (`food-raw.csv`) and **Consumables** (`consumables-raw.csv`) migrated into **MySQL** (`Inventory_ Analysis`) to clean raw columns, calculate stock discrepancies (`ecart`), classify status (`Match`, `Shortage`, `Surplus`), and comparer both categories.
+Inventory variance analysis for **Food** (`food-raw.csv`) and **Consumables** (`consumables-raw.csv`) migrated into **MySQL** (`Inventory_ Analysis`) to clean raw columns, calculate stock discrepancies (`ecart`), classify status (`Match`, `Shortage`, `Surplus`), and compare both categories.
 
 ## Calculation Logic & Status Rules
 - **Variance (`ecart`):**
@@ -9,7 +9,7 @@ Inventory variance analysis for **Food** (`food-raw.csv`) and **Consumables** (`
  <table>
  <tr>
   <td align="center">
-$$\boxed{\mathit{ecart} = \mathit{bal\_qty}-(\mathit{stock\_qty} - \mathit{consumption\_qty})}$$
+$$\mathit{ecart} = \mathit{bal\_qty}-(\mathit{stock\_qty} - \mathit{consumption\_qty}})$$
   </td>
   </tr>
 </table>
