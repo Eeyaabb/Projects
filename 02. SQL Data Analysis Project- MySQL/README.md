@@ -3,13 +3,13 @@
 Inventory variance analysis for **Food** (`food-raw.csv`) and **Consumables** (`consumables-raw.csv`) migrated into **MySQL** (`Inventory_ Analysis`) to clean raw columns, calculate stock discrepancies (`ecart`), classify status (`Match`, `Shortage`, `Surplus`), and compare both categories.
 
 ## Calculation Logic & Status Rules
-- **Variance (`ecart`):**
+- **Variance (`Ecart`):**
 
 <div align="center">
  <table>
  <tr>
   <td align="center">
-$$\mathit{ecart} = \mathit{bal}_{qty}-(\mathit{stock}_{qty} - \mathit{consumption}_{qty})$$
+$$\mathit{Ecart} = \mathit{bal}_{qty}-(\mathit{stock}_{qty} - \mathit{consumption}_{qty})$$
   </td>
   </tr>
 </table>
