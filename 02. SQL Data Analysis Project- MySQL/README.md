@@ -54,5 +54,8 @@ Combined `food` and `consumables` via `UNION ALL` to compare `item_count`, `tota
 - **Matched vs. Surplus items:** `food` has 135 matched items and 1 surplus (`+0.200`), while `consumables` has 68 matched items and 2 surplus (`+1.000`).
 
 ## Tools Used
-- **MySQL & MySQL Workbench**
-- **Canva & Github Markdown**
+> [!TIP]
+> 
+> - **MySQL & MySQL Workbench**
+> - **Canva & Github Markdown**
+> - 
