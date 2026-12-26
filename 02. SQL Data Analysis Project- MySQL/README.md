@@ -23,7 +23,7 @@ Cleaned text and numeric columns in `food_cleaned` and `consumables_cleaned` usi
 ![Data Cleaning view food_cleaned and consumables_cleaned with TRIM, REPLACE, and CAST](___)
 
 ### Step 3: `Ecart` Calculation & Status Summary
-Calculated `ecart, assigned `Match`, or `Shortage`, or `Surplus`, and summarized otem counts and net variance.
+Calculated `ecart`, assigned `Match`, or `Shortage`, or `Surplus`, and summarized otem counts and net variance.
 
 ![Variance Calculation Ecart, condition_status, and summary counts for food_ecart_condition](___)
 
