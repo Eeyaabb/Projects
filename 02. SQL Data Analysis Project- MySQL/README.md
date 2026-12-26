@@ -4,7 +4,8 @@ Inventory variance analysis for **Food** (`food-raw.csv`) and **Consumables** (`
 
 ## Calculation Logic & Status Rules
 - **Variance (`ecart`):**
-<div align="center>
+
+<div align="center">
  <table>
  <tr>
   <td align="center">
