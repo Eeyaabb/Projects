@@ -22,6 +22,6 @@
 
 - **Tools:** Power BI, DAX
 - **Focus:** Interactive variance visualization (`ecart`), status breakdown, and cross_category insight.
-- 👉 [Open Project Folder & Full README](./03%20Power%20BI-Inventory-Variance-Dashboard/)
+- 👉 [Open Project Folder & Full README](./03.%20Power%20BI-Inventory-Variance-Dashboard/)
   
 </details>
