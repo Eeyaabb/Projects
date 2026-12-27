@@ -13,7 +13,7 @@
 
   - **Tools:** SQL (MySQL)
   - **Focus:** Data cleaning, querying, aggregation, and business insights.
-  - 👉 [Open Project Folder & Full README](./02-SQL-Analysis/)
+  - 👉 [Open Project Folder & Full README](./02.%20SQL%20Data%20Analysis%20Project-%20MySQL/)
 
 </details>
 
