@@ -60,7 +60,7 @@ Ecart = Inventory-Analysis[Bal.] - (Inventory-Analysis[Stock Qty.] - Inventory-A
 * **Food** (`55,19%`match rate) outperforms **Consumables** (`47,89` match rate) in stock alignment.
 * Biggeest deficits hit consumables like `Hogis Bag (big) (pcs)` (`-2,432`), `Tissue Paper` (`-1,114`), and `Hogis Bag (small) (pcs)` (`-1,058`), making **Top 8** SKU tracking the top priority.
 
-> ## Tools Used
+## Tools Used
 > [!TIP]
 > 
 > **Power BI Desktop & Power Query:** Data cleaning, table appending (`Invetory-Analysis`), Visuals, and Slicers.
