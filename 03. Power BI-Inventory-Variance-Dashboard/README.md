@@ -20,17 +20,17 @@ and side by side category comparison.
 ---
 
 ### 2. Power BI. Calculated Columns
-* **Description:** Adds calculated columns in Table View to compute item variance
+* **Description:** Adds calculated columns in Table View to compute item variance and classify records into `Match`, `Shortage`, or `Surplus` (`condition_status`).
+
 <div align="center">
 <table>
 <tr>
 <td align="center">
-(Ecart = Inventory-Analysis[Bal.] - (Inventory-Analysis[Stock Qty.] - Inventory-Analysis[Total Consuption]))
+Ecart = Inventory-Analysis[Bal.] - (Inventory-Analysis[Stock Qty.] - Inventory-Analysis[Total Consuption])
 </td>
 </tr>
 </table>
 </div>
-and classify records into `Match`, `Shortage`, or `Surplus` (`condition_status`).
 
 ![2. Power BI Calculated Columns](---)
 
