@@ -52,3 +52,20 @@ Ecart = Inventory-Analysis[Bal.] - (Inventory-Analysis[Stock Qty.] - Inventory-A
 * **Description:** Compare `Consumables` (`142` items, `72` Shortage, `47,89%` Match rate) against `Food` (`241` items, `107` Shortage, `55,19%` Match rate) using the `Category` filter to highlight differences in stock alignement and variance across categories.
 
 ![5. Power BI Comparison](https://github.com/Eeyaabb/Projects/blob/main/03.%20Power%20BI-Inventory-Variance-Dashboard/5.Power%20BI.%20comparison.png)
+
+--- 
+
+## Key Takeaways
+* Net Variance is **`-14 301,1`** across **383** items, with **179** Shortage and a **`52,48`** match rate.
+* **Food** (`55,19%`match rate) outperforms **Consumables** (`47,89` match rate) in stock alignment.
+* Biggeest deficits hit consumables like `Hogis Bag (big) (pcs)` (`-2,432`), `Tissue Paper` (`-1,114`), and `Hogis Bag (small) (pcs)` (`-1,058`), making **Top 8** SKU tracking the top priority.
+
+---
+>[tips]
+>
+> ## Tools Used
+>
+> **Power BI Desktop & Power Query:** Data cleaning, table appending (`Invetory-Analysis`), Visuals, and Slicers.
+> **DAX:** Calculated Columns (`ecart`, `condition_status`) and KPI mesures (`Total Items`, `Total Ecart`, `Shortage count`, `Match count`, `Match rate %`).
+> **WPS Office & GitHub:** Spreadsheet inspection and repository documentation.
+>
