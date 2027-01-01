@@ -6,7 +6,9 @@ This project consolidate, cleans, and audits physical inventory records across *
 ## Dataset & Scope 
 * **Food (`Food`):** 241 items standardized with category tagging (`Category`) and variance status classification (`Match`, `Shortage`, `Surplus`).
 * **Consumables (`Consumables`):** 142 items consolidated with variance (`ecart`) tracking and summary reporting.
-* **Unified Model & Comparison (`Inventory-Analysis`):** 383 total items combined for overall KPIs (`Total Ecart` = `-14 301.1`, `Shortage count` = `179`, `Match Rate %` = `52.48%`) and side by side category comparison.
+* **Unified Model & Comparison (`Inventory-Analysis`):** 383 total items combined for overall KPIs
+(`Total Ecart` = `-14 301.1`, `Shortage count` = `179`, `Match Rate %` = `52.48%`)
+and side by side category comparison.
 
 ---
 
@@ -18,7 +20,9 @@ This project consolidate, cleans, and audits physical inventory records across *
 ---
 
 ### 2. Power BI. Calculated Columns
-* **Description:** Adds calculated columns in Table View to compute item variance (`ecart = `Inventory-Analysis`[Bal.] - (`Inventory-Analysis`[Stock Qty.] - `Inventory-Analysis`[Total Consuption])`) and classify records into `Match`, `Shortage`, or `Surplus` (`condition_status`).
+* **Description:** Adds calculated columns in Table View to compute item variance
+(`Ecart = `Inventory-Analysis`[Bal.] - (`Inventory-Analysis`[Stock Qty.] - `Inventory-Analysis`[Total Consuption])`)
+and classify records into `Match`, `Shortage`, or `Surplus` (`condition_status`).
 
 ![2. Power BI Calculated Columns](---)
 
