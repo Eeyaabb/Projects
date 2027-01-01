@@ -7,7 +7,16 @@ This project consolidate, cleans, and audits physical inventory records across *
 * **Food (`Food`):** 241 items standardized with category tagging (`Category`) and variance status classification (`Match`, `Shortage`, `Surplus`).
 * **Consumables (`Consumables`):** 142 items consolidated with variance (`ecart`) tracking and summary reporting.
 * **Unified Model & Comparison (`Inventory-Analysis`):** 383 total items combined for overall KPIs
+<div align="center">
+<table>
+<tr>
+<td align="center">
+  
 (`Total Ecart` = `-14 301.1`, `Shortage count` = `179`, `Match Rate %` = `52.48%`)
+</td>
+</tr>
+</table>
+</div>
 and side by side category comparison.
 
 ---
