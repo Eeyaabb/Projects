@@ -61,7 +61,7 @@ Ecart = Inventory-Analysis[Bal.] - (Inventory-Analysis[Stock Qty.] - Inventory-A
 * Biggeest deficits hit consumables like `Hogis Bag (big) (pcs)` (`-2,432`), `Tissue Paper` (`-1,114`), and `Hogis Bag (small) (pcs)` (`-1,058`), making **Top 8** SKU tracking the top priority.
 
 ---
->[!tips]
+>[!TIPS]
 >
 > ## Tools Used
 >
