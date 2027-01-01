@@ -13,7 +13,7 @@ This project consolidate, cleans, and audits physical inventory records across *
 ### 1. Power BI. Cleaning & Merging
 * **Description:** Opens **Data Transform** (Power Query) from Power BI Desktop, standardizes `Food` and `Consumables` tables, and appends them via **Add requetes as new** (`Table.Combine{Food, Consumables})`) into the unified `Inventory-Analysis` table with **383** total items (`item`, `Stock Qty.`, `Total Conssumption`, `Bal.`, `Category`).
 
-![1. Power BI Cleaning & Merging]((---)
+![1. Power BI Cleaning & Merging](---)
 
 ---
 
