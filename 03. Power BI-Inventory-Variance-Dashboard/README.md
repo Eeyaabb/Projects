@@ -1,7 +1,7 @@
 # Inventory Variance & Stock Status Analysis (Power BI)
 
 ## Overview
-This project consolidate, cleans, and audits physical inventory records across **Food** (241 items) and **Consumables** (142 items) using **Power BI Desktop** (Power Query, Calculated Columns, and DAX mesures) to compute stock variance (`ecart`), classify discepancy statuses (`Match`, `Shortage`, `Surplus`), and compare operational stock control across both categories.
+This project consolidate, cleans, and audits physical inventory records across **Food** (241 items) and **Consumables** (142 items) using **Power BI Desktop** (Power Query, Calculated Columns, and DAX mesures) to compute stock variance (`ecart`), classify discrepancy statuses (`Match`, `Shortage`, `Surplus`), and compare operational stock control across both categories.
 
 ## Dataset & Scope 
 * **Food (`Food`):** 241 items standardized with category tagging (`Category`) and variance status classification (`Match`, `Shortage`, `Surplus`).
