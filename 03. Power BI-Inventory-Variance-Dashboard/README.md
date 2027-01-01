@@ -25,7 +25,7 @@ and side by side category comparison.
 <table>
 <tr>
 <td align="center">
-(`Ecart = `Inventory-Analysis`[Bal.] - (`Inventory-Analysis`[Stock Qty.] - `Inventory-Analysis`[Total Consuption])`)
+(Ecart = Inventory-Analysis[Bal.] - (Inventory-Analysis[Stock Qty.] - Inventory-Analysis[Total Consuption]))
 </td>
 </tr>
 </table>
