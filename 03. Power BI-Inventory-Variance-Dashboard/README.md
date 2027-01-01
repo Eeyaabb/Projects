@@ -53,8 +53,6 @@ Ecart = Inventory-Analysis[Bal.] - (Inventory-Analysis[Stock Qty.] - Inventory-A
 
 ![5. Power BI Comparison](https://github.com/Eeyaabb/Projects/blob/main/03.%20Power%20BI-Inventory-Variance-Dashboard/5.Power%20BI.%20comparison.png)
 
---- 
-
 ## Key Takeaways
 * Net Variance is **`-14 301,1`** across **383** items, with **179** Shortage and a **`52,48`** match rate.
 * **Food** (`55,19%`match rate) outperforms **Consumables** (`47,89` match rate) in stock alignment.
