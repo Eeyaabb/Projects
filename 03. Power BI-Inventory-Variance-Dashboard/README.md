@@ -18,24 +18,25 @@ This project consolidate, cleans, and audits physical inventory records across *
 ---
 
 ### 2. Power BI. Calculated Columns
-*
+* **Description:** Adds calculated columns in Table View to compute item variance (`ecart = `Inventory-Analysis`[Bal.] - (`Inventory-Analysis`[Stock Qty.] - `Inventory-Analysis`[Total Consuption])`) and classify records into `Match`, `Shortage`, or `Surplus` (`condition_status`).
 
 ![2. Power BI Calculated Columns](---)
 
 ---
 
 ### 3. Power BI. DAX Mesures & KPIs
-*
+* **Description:** Creates core DAX measures to track inventory metrics across `Inventory-Analysis`, including `Total Items` (`COUNTROWS`), `Total Ecart` (`SUM` = `-14 301.1`), `Shortage count` (`179`), `Match count`, and `Match Rate %` (`DIVIDE` = `52,48%`).
 
 ![3. Power BI DAX Mesures a KPIs](---)
 
 ---
 
-### 4. Power BI Building Visual & Slicers](---)
+### 4. Power BI Building Visual & Slicers
+* **Description:** Confugures the report canvas with KPI cards (`Total Ecart`, `Total Items`, `Shortage count`, `Match Rate %`), a `Category` slicer (`Consumables` with `142` items and `Food` with `241` items), a stacked horizontal bar chart `Category` and `condition_status`, and a variance chart by `item`.
 
----
+![4. Power BI Building Visual & Slicers](---)
 
 ### 5. Power BI Comparison
-*
+* **Description:** Compare `Consumables` (`142` items, `72` Shortage, `47,89%` Match rate) against `Food` (`241` items, `107` Shortage, `55,19%` Match rate) using the `Category` filter to highlight differences in stock alignement and variance across categories.
 
 ![5. Power BI Comparison](---)
