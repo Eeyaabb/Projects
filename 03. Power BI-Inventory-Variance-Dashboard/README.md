@@ -15,7 +15,7 @@ and side by side category comparison.
 ### 1. Power BI. Cleaning & Merging
 * **Description:** Opens **Data Transform** (Power Query) from Power BI Desktop, standardizes `Food` and `Consumables` tables, and appends them via **Add requetes as new** (`Table.Combine{Food, Consumables})`) into the unified `Inventory-Analysis` table with **383** total items (`item`, `Stock Qty.`, `Total Conssumption`, `Bal.`, `Category`).
 
-![1. Power BI Cleaning & Merging](---)
+![1. Power BI Cleaning & Merging](https://github.com/Eeyaabb/Projects/blob/main/03.%20Power%20BI-Inventory-Variance-Dashboard/1.Power%20BI.%20Cleaning%20%26%20Merging%20.png)
 
 ---
 
@@ -32,23 +32,23 @@ Ecart = Inventory-Analysis[Bal.] - (Inventory-Analysis[Stock Qty.] - Inventory-A
 </table>
 </div>
 
-![2. Power BI Calculated Columns](---)
+![2. Power BI Calculated Columns](https://github.com/Eeyaabb/Projects/blob/main/03.%20Power%20BI-Inventory-Variance-Dashboard/2.Power%20BI.%20Calculated%20Columns.png)
 
 ---
 
 ### 3. Power BI. DAX Mesures & KPIs
 * **Description:** Creates core DAX measures to track inventory metrics across `Inventory-Analysis`, including `Total Items` (`COUNTROWS`), `Total Ecart` (`SUM` = `-14 301.1`), `Shortage count` (`179`), `Match count`, and `Match Rate %` (`DIVIDE` = `52,48%`).
 
-![3. Power BI DAX Mesures a KPIs](---)
+![3. Power BI DAX Mesures a KPIs](https://github.com/Eeyaabb/Projects/blob/main/03.%20Power%20BI-Inventory-Variance-Dashboard/3.Power%20BI.%20%20DAX%20Mesures%20%26%20KPIs%20.png)
 
 ---
 
 ### 4. Power BI Building Visual & Slicers
 * **Description:** Confugures the report canvas with KPI cards (`Total Ecart`, `Total Items`, `Shortage count`, `Match Rate %`), a `Category` slicer (`Consumables` with `142` items and `Food` with `241` items), a stacked horizontal bar chart `Category` and `condition_status`, and a variance chart by `item`.
 
-![4. Power BI Building Visual & Slicers](---)
+![4. Power BI Building Visual & Slicers](https://github.com/Eeyaabb/Projects/blob/main/03.%20Power%20BI-Inventory-Variance-Dashboard/4.Power%20BI.%20Building%20Visual%20%26%20Slices.png)
 
 ### 5. Power BI Comparison
 * **Description:** Compare `Consumables` (`142` items, `72` Shortage, `47,89%` Match rate) against `Food` (`241` items, `107` Shortage, `55,19%` Match rate) using the `Category` filter to highlight differences in stock alignement and variance across categories.
 
-![5. Power BI Comparison](---)
+![5. Power BI Comparison](https://github.com/Eeyaabb/Projects/blob/main/03.%20Power%20BI-Inventory-Variance-Dashboard/5.Power%20BI.%20comparison.png)
