@@ -63,8 +63,8 @@ Ecart = Inventory-Analysis[Bal.] - (Inventory-Analysis[Stock Qty.] - Inventory-A
 ---
 
 > ## Tools Used
-> 
 > [!TIPS]
+> 
 > **Power BI Desktop & Power Query:** Data cleaning, table appending (`Invetory-Analysis`), Visuals, and Slicers.
 > **DAX:** Calculated Columns (`ecart`, `condition_status`) and KPI mesures (`Total Items`, `Total Ecart`, `Shortage count`, `Match count`, `Match rate %`).
 > **WPS Office & GitHub:** Spreadsheet inspection and repository documentation.
